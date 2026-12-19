@@ -1,0 +1,25 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="duckdb" />
+          <option value="setuptools_scm" />
+          <option value="pandas" />
+          <option value="pandas-stubs" />
+          <option value="python-dateutil" />
+          <option value="pytz" />
+          <option value="pdoc" />
+          <option value="pre-commit" />
+          <option value="ruff" />
+          <option value="types-python-dateutil" />
+          <option value="types-pytz" />
+          <option value="typing_extensions" />
+          <option value="pyperf" />
+          <option value="sqlglotrs" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
